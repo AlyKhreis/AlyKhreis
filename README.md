@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Aly 👋
 
-<!--
-**AlyKhreis/AlyKhreis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at McGill University, building toward a career in quantitative development at high-frequency trading firms.
 
-Here are some ideas to get you started:
+## What I'm Working On
+- 🔨 C++ Hash Table — custom implementation with double hashing and dynamic resizing
+- 📈 C++ Backtesting Engine — user-defined trading strategies with performance metrics
+- 📚 Reading: *Quantitative Trading* by Ernest Chan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Languages:** C++, Python, Java, C
+- **Interests:** Low-latency systems, market microstructure, algorithmic trading
+
+## Connect
+- 📧 akakhreis@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/aly-khreis-b9296934b/)
