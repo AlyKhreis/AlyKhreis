@@ -1,4 +1,4 @@
-## Hi, I'm Aly 👋
+## Hi, I'm Aly 
 
 Computer Engineering student at McGill University, building toward a career in quantitative development at high-frequency trading firms.
 
